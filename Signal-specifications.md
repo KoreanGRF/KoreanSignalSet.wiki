@@ -1,5 +1,5 @@
-Korean Signal Set 1.0.2 기준<br />
-Based in Korean Signal Set 1.0.2
+Korean Signal Set 1.1.0 기준<br />
+Based in Korean Signal Set 1.1.0
 
 > [**목차 / Table of contents**](#toc)
 > * [**구식(완목식) 신호기 / Semaphore signal**](#구식완목식-신호기--semaphore-signal)
