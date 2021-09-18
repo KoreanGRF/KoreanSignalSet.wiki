@@ -72,7 +72,7 @@ Based in Korean Signal Set 1.2.0
 <br />
 <br />
 <br />
-<a name="footnote_1">[TVM]</a>: 매개변수 '구식 폐색 신호기를 TVM 폐색 표지로 변경' 적용시 <br /> [TVM]: Enabling 'Change semaphore block signal to TVM block sign' parameter<br />
+<a name="footnote_1">[TVM]</a>: 매개변수 '구식 폐색 신호기를 TVM 폐색 표지로 변경' 적용시, '자동차 통행 방향' 설정에 따라 스프라이트가 변경됨 <br /> [TVM]: Enabling 'Change semaphore block signal to TVM block sign' parameter, depending on Left- or right-hand traffic of 'Road vehicles' setting<br />
 <br />
 <a name="footnote_2">[Home]</a>: 장내신호기 역할 <br /> [Home]: Working like Home signal<br />
 <br />
